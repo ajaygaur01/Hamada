@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
-    title: `${product.name} | Kaori by Chiran`,
+    title: product.name,
     description: product.short_description,
   };
 }

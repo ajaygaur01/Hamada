@@ -32,7 +32,7 @@ export default function Navbar() {
           <div className="shrink-0">
             <Link
               href="/"
-              aria-label="Kaori by Chiran home"
+              aria-label="Hamada home"
             >
               <Image
                 src="/logo.avif"

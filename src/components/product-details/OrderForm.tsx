@@ -32,7 +32,7 @@ export default function OrderForm({ variants, productSlug }: OrderFormProps) {
 
   const activeSizeStr = selectedSampleVariant?.size || "";
   const whatsappMsg = `Hi Hamada, I am interested in inquiring about the ${productSlug} (${activeSizeStr}).`;
-  const whatsappUrl = `https://wa.me/919899923445?text=${encodeURIComponent(whatsappMsg)}`;
+  const whatsappUrl = `https://wa.me/919311928704?text=${encodeURIComponent(whatsappMsg)}`;
 
   const trustItems = [
     { icon: <ShieldCheck className="w-4 h-4 text-zinc-600" />, text: "Direct Kagoshima single origin" },

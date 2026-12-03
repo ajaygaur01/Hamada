@@ -4,7 +4,7 @@ import ConnectInfo from "@/components/contact/ConnectInfo";
 import InquiryForm from "@/components/contact/InquiryForm";
 
 export const metadata: Metadata = {
-  title: "Contact Us | Kaori by Chiran",
+  title: "Contact Us",
   description:
     "Get in touch with us for wholesale inquiries, product questions, or partnership opportunities. We'd love to hear from you.",
 };

@@ -485,7 +485,7 @@ export const generateOrderInvoice = async (order: any) => {
   doc.setFont("helvetica", "normal");
   doc.setFontSize(7.5);
   doc.setTextColor(113, 113, 122);
-  doc.text("+919354262542 | info@chirantea.in | 06AAGCH4681R1ZV https://www.hamadaglobaltrading.com/      Page 1 / 1", 105, 285, { align: "center" });
+  doc.text("+919311928704 | info@chirantea.in | 06AAGCH4681R1ZV https://www.hamadaglobaltrading.com/      Page 1 / 1", 105, 285, { align: "center" });
 
   // 14. Save PDF in browser
   if (typeof window !== "undefined") {

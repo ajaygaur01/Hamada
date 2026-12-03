@@ -20,7 +20,7 @@ export default function HemasStory() {
               <p>
                 But selling in India, Hema found that the kind of authentic, high-quality
                 Japanese tea she sought wasn&apos;t accessible to business owners looking to offer
-                truly exceptional drinks. That gap became her purpose. Kaori by Chiran was born from
+                truly exceptional drinks. That gap became her purpose. Hamada was born from
                 a deep desire to connect Japanese tea heritage with Indian hospitality —
                 bringing the best of Japan directly to cafes, restaurants, hotels, and wellness brands across India.
               </p>

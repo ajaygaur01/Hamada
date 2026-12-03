@@ -12,7 +12,7 @@ export default function ConnectInfo() {
       {/* WhatsApp Button (Primary CTA) */}
       <div>
         <a
-          href="https://wa.me/919899923445"
+          href="https://wa.me/919311928704"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center justify-center gap-3 w-full bg-[#25D366] text-white font-bold py-4 rounded-xl text-sm hover:bg-[#128C7E] transition-all hover:shadow-md cursor-pointer"
@@ -72,10 +72,9 @@ export default function ConnectInfo() {
           </svg>
         </div>
         <div>
-          <p className="text-[10px] font-bold tracking-widest uppercase text-zinc-400 mb-1">PHONE NUMBERS</p>
+          <p className="text-[10px] font-bold tracking-widest uppercase text-zinc-400 mb-1">PHONE</p>
           <div className="flex flex-col gap-1">
-            <a href="tel:+919899923445" className="text-sm font-semibold text-zinc-800 hover:text-[#D04636] transition-colors">+91 98999 23445</a>
-            <a href="tel:+919354262542" className="text-sm font-semibold text-zinc-800 hover:text-[#D04636] transition-colors">+91 93542 62542</a>
+            <a href="tel:+919311928704" className="text-sm font-semibold text-zinc-800 hover:text-[#D04636] transition-colors">+91 93119 28704</a>
           </div>
           <p className="text-[10px] text-zinc-400 mt-1">Mon – Sat, 10 AM – 6 PM IST</p>
         </div>

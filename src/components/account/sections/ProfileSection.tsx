@@ -81,7 +81,7 @@ export default function ProfileSection({
                   <label className="text-sm font-medium text-zinc-700">Company Name</label>
                   <input
                     type="text"
-                    defaultValue="Kaori B2B Client"
+                    defaultValue="Hamada B2B Client"
                     readOnly
                     className={`w-full px-4 py-2.5 rounded-lg border text-sm outline-none transition-all ${
                       profile.gstin_verified 
@@ -150,7 +150,7 @@ export default function ProfileSection({
                 <div className="w-full bg-zinc-50 rounded-lg p-4 text-left border border-zinc-200 space-y-3">
                   <div>
                     <p className="text-xs text-zinc-400 uppercase font-semibold tracking-wider">Company</p>
-                    <p className="font-medium text-zinc-900 text-sm">Kaori B2B Client</p>
+                    <p className="font-medium text-zinc-900 text-sm">Hamada B2B Client</p>
                   </div>
                   <div>
                     <p className="text-xs text-zinc-400 uppercase font-semibold tracking-wider">GSTIN</p>

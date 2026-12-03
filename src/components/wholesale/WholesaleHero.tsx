@@ -11,7 +11,7 @@ export default function WholesaleHero() {
           Wholesale Japanese Tea<br />for Indian Businesses
         </h1>
         <p className="text-zinc-400 text-sm leading-relaxed max-w-xl mx-auto mb-10">
-          Partner with Kaori by Chiran to bring authentic Japanese tea directly from Kagoshima to your business. Flexible MOQs, competitive pricing, and pan-India wholesale delivery.
+          Partner with Hamada to bring authentic Japanese tea directly from Kagoshima to your business. Flexible MOQs, competitive pricing, and pan-India wholesale delivery.
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link

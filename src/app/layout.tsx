@@ -26,7 +26,10 @@ const notoSansJp = Noto_Sans_JP({
 });
 
 export const metadata: Metadata = {
-  title: "Hamada | Premium Japanese Tea",
+  title: {
+    default: "Hamada | Premium Japanese Tea",
+    template: "%s | Hamada",
+  },
   description: "B2B wholesale Japanese tea, directly sourced from Kagoshima, Japan.",
   icons: {
     icon: "/logo.avif",
@@ -56,7 +59,7 @@ export default async function RootLayout({
 
             {/* Sticky WhatsApp Button */}
             <a
-              href="https://wa.me/919899923445"
+              href="https://wa.me/919311928704"
               target="_blank"
               rel="noopener noreferrer"
               className="fixed bottom-6 left-6 z-[60] bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:scale-110 transition-transform flex items-center justify-center group"

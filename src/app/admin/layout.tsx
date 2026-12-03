@@ -2,7 +2,7 @@ import { redirect } from "next/navigation";
 import { getServerAuthUser } from "@/lib/auth/server-session";
 import AdminShell from "@/components/admin/AdminShell";
 
-export const metadata = { title: "Admin — Kaori by Chiran" };
+export const metadata = { title: "Admin" };
 
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {
   const user = await getServerAuthUser();

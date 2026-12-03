@@ -30,7 +30,7 @@ I would like to submit a business inquiry. Here are my details:
 Message:
 ${message}`;
 
-    const whatsappUrl = `https://wa.me/919899923445?text=${encodeURIComponent(whatsappMsg)}`;
+    const whatsappUrl = `https://wa.me/919311928704?text=${encodeURIComponent(whatsappMsg)}`;
     window.open(whatsappUrl, "_blank", "noopener,noreferrer");
   };
 

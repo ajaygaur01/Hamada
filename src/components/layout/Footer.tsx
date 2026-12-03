@@ -12,11 +12,11 @@ export default function Footer() {
             <Link
               href="/"
               className="mb-6 inline-flex items-center rounded-md bg-white border border-[#D04636] text-[#D04636] px-3 py-2 transition-colors hover:bg-[#fdebea]"
-              aria-label="Kaori by Chiran home"
+              aria-label="Hamada home"
             >
               <Image
                 src="/logo.avif"
-                alt="Kaori by Chiran logo"
+                alt="Hamada logo"
                 width={120}
                 height={36}
                 className="h-9 w-auto object-contain"
@@ -59,8 +59,7 @@ export default function Footer() {
               </li>
               <li className="flex flex-col gap-0.5">
                 <span className="text-[10px] font-bold text-zinc-400 uppercase tracking-wider">Phone</span>
-                <a href="tel:+919899923445" className="hover:text-zinc-900">+91 98999 23445</a>
-                <a href="tel:+919354262542" className="hover:text-zinc-900">+91 93542 62542</a>
+                <a href="tel:+919311928704" className="hover:text-zinc-900">+91 93119 28704</a>
               </li>
               <li className="flex flex-col gap-0.5">
                 <span className="text-[10px] font-bold text-zinc-400 uppercase tracking-wider">Email</span>

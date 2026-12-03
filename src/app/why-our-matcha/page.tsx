@@ -4,7 +4,7 @@
 import Image from "next/image";
 
 export const metadata = {
-  title: "Why Our Matcha – Premium Japanese Tea for B2B",
+  title: "Why Our Matcha",
   description:
     "Discover the unparalleled quality, sustainability, and heritage behind our matcha. Perfect for wholesale partners seeking elite Japanese tea.",
 };

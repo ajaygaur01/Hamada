@@ -51,7 +51,7 @@ export default function TopReviews({ reviews }: { reviews: LandingReview[] }) {
             What wholesale partners say
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-zinc-600 sm:text-base">
-            Real feedback from verified accounts after sampling and ordering through Kaori.
+            Real feedback from verified accounts after sampling and ordering through Hamada.
           </p>
         </div>
 

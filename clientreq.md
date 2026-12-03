@@ -155,7 +155,7 @@ One or two strong photographs.
 Minimal text, maximum feeling.
 Contact Page 
 WhatsApp link as the primary contact method. Email: info@chirantea.in. 
-Phone: 9899923445. 
+Phone: 9311928704. 
 A short inquiry form for large or custom orders with fields for name, business name, email, 
 message, and optional monthly requirement estimate.
 Mobile Responsiveness 

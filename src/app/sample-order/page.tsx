@@ -2,6 +2,13 @@ import prisma from "@/lib/prisma";
 import SampleOrderPageClient from "@/components/sample-order/SampleOrderPageClient";
 import { getServerAuthUser } from "@/lib/auth/server-session";
 import { isSampleSize } from "@/lib/tea-size";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Order a Sample",
+  description:
+    "Order a Hamada tea sample for your cafe, hotel, or kitchen. Choose a product, add delivery details, and pay online.",
+};
 
 type SearchParams = Promise<{
   product?: string | string[];

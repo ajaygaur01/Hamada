@@ -3,7 +3,7 @@ import AboutHero from "@/components/about/AboutHero";
 import AboutStoryTimeline from "@/components/about/AboutStoryTimeline";
 
 export const metadata: Metadata = {
-  title: "About Us | Kaori by Chiran",
+  title: "About Us",
   description:
     "40 years of Japanese tea craftsmanship. Learn about Hamada Tea Co., our origins in Kagoshima, and Hema's mission to bring authentic Japanese tea to India.",
 };

@@ -5,6 +5,13 @@ import ProductGrid from "@/components/products/ProductGrid";
 import ProductInfoTabs from "@/components/products/ProductInfoTabs";
 import { pickHeroImageUrl, productCardImageInclude } from "@/lib/product-images";
 import { Suspense } from "react";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Our Products",
+  description:
+    "Wholesale Japanese teas from Hamada, including ceremonial matcha, culinary matcha, hojicha, sencha, and sample sets.",
+};
 
 export default async function ProductsPage() {
   // Fetch data from database
